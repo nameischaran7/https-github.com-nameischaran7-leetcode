@@ -15,4 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+## Sliding Window
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->
