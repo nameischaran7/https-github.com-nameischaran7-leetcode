@@ -33,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Database
+|  |
+| ------- |
+| [1193-monthly-transactions-i](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1193-monthly-transactions-i) |
 <!---LeetCode Topics End-->
