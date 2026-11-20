@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0135-candy](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0135-candy) |
+| [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Array
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0434-number-of-segments-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Simulation
 |  |
@@ -74,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+## Hash Table
+|  |
+| ------- |
+| [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
+## Counting
+|  |
+| ------- |
+| [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 <!---LeetCode Topics End-->
