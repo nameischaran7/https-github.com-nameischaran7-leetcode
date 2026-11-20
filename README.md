@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0292-nim-game) |
+| [1344-angle-between-hands-of-a-clock](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
