@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0434-number-of-segments-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0434-number-of-segments-in-a-string) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
