@@ -1,6 +1,7 @@
 class ProductOfNumbers {
     int[] pre;
     int i;
+    int z=Integer.MIN_VALUE;
     public ProductOfNumbers() {
         i=1;
         pre=new int[4000002];
@@ -11,15 +12,14 @@ class ProductOfNumbers {
         if(num!=0){
         pre[i]=pre[i-1]*num;}
         else {
-            int j=i-1;
-            while(j>=0)pre[j--]=0;
+            z=i;
             pre[i]=1;
         }
         i++;
     }
     
     public int getProduct(int k) {
-        if(pre[i-k-1]==0)return 0;
+        if(z>=i-k)return 0;
         return pre[i-1]/pre[i-k-1];
     }
 }
