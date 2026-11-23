@@ -100,4 +100,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+## Depth-First Search
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Graph Theory
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
