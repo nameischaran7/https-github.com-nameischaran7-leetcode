@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0040-combination-sum-ii) |
 | [0135-candy](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0135-candy) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
@@ -137,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
