@@ -5,7 +5,7 @@ class ProductOfNumbers {
     public ProductOfNumbers() {
         i=1;
         pre=new int[4000002];
-        Arrays.fill(pre,1);
+        pre[0]=1;
     }
     
     public void add(int num) {
