@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0292-nim-game) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
+| [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0135-candy](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0135-candy) |
+| [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## String
 |  |
@@ -91,5 +94,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
