@@ -102,11 +102,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Depth-First Search
 |  |
@@ -158,4 +160,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
