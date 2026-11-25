@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Counting
 |  |
 | ------- |
@@ -168,4 +170,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
+## Binary Search
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
+## Rolling Hash
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
