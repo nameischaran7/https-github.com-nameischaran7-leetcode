@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0434-number-of-segments-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 | [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -188,4 +190,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
