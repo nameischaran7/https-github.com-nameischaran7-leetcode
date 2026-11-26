@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0292-nim-game) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [3360-stone-removal-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3360-stone-removal-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3360-stone-removal-game) |
 ## Database
 |  |
 | ------- |
