@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0040-combination-sum-ii) |
+| [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [0135-candy](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0135-candy) |
 | [0216-combination-sum-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0216-combination-sum-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0131-palindrome-partitioning) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Brainteaser
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
