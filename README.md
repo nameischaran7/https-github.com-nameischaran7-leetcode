@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0434-number-of-segments-in-a-string](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0434-number-of-segments-in-a-string) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0040-combination-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0216-combination-sum-iii) |
 ## Enumeration
@@ -193,9 +196,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
