@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [0135-candy](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0135-candy) |
+| [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0216-combination-sum-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
@@ -37,11 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## String
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
