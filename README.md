@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0216-combination-sum-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
+| [1357-apply-discount-every-n-orders](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 | [2384-largest-palindromic-number](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2384-largest-palindromic-number) |
 | [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0901-online-stock-span](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2043-simple-bank-system](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/2043-simple-bank-system) |
 ## Data Stream
 |  |
