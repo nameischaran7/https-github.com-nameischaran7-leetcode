@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0292-nim-game) |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3360-stone-removal-game) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Stack
 |  |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
@@ -214,4 +217,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/0127-word-ladder) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nameischaran7/https-github.com-nameischaran7-leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
